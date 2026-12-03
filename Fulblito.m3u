@@ -116,16 +116,22 @@ http://181.119.233.211:8000/play/a03k
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/15HWTvNp/sky-Sports.jpg" group-title="Fútbol", Sky Sports La Liga SD mega (Servidor 9)
 http://181.78.49.179:8000/play/deportes
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MKTB9WHS/WA-1795357843968.jpg" group-title="Fútbol", DAZN La Liga Marserjuan 
+http://51.255.39.160:1893/PANDA/7ZlhVM3jJD/256
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar+ La Liga Maserjuan
+http://51.255.39.160:1893/PANDA/7ZlhVM3jJD/255
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kgvDCCXY/WA-1795973273177.jpg" group-title="Fútbol", Liga de Campeones Movistar+ Maserjuan
+http://57.129.40.7:4739/PANDA/clCJ3I/485
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MKTB9WHS/WA-1795357843968.jpg" group-title="Fútbol", DAZN La Liga
 http://154.54.220.142:43167/play/a002/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar La Liga
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar+ La Liga
 http://154.54.220.142:43167/play/a003/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar La Liga Maserjuan
-http://51.255.39.160:1893/PANDA/7ZlhVM3jJD/255
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kgvDCCXY/WA-1795973273177.jpg" group-title="Fútbol", Liga de Campeones Movistar
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kgvDCCXY/WA-1795973273177.jpg" group-title="Fútbol", Liga de Campeones Movistar+
 http://154.54.220.142:43167/play/a001/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y0T7XbsC/53581-750.jpg" group-title="Fútbol", Vix Premium Tigo mega (Servidor 1)
