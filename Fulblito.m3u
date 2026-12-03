@@ -613,13 +613,13 @@ http://167.249.23.102:8000/play/a06z/index.m3u8
 http://stream.giostreaming.app/canal11/canal11.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YSZcGh1m/images-(3).png" group-title="Canales de El Salvador 🇸🇻",Canal 12
-http://186.3.191.218:8000/play/a0ut
+http://181.119.233.211:8000/play/a01j
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/brfKgWVT/images-(4).png" group-title="Canales de El Salvador 🇸🇻",Taber TV
 https://5fc584f3f19c9.streamlock.net/tabertv/videotabertv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bN8mNVZV/Foto-Perfil-ELIM-TV.png" group-title="Canales de El Salvador 🇸🇻",Elim TV
-http://38.224.231.176:8000/play/a0b7/index.m3u8
+http://45.5.118.136:8888/play/a0li/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Prg844T7/images-(2).jpg" group-title="Canales de El Salvador 🇸🇻",Iglesia El Camino
 https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
