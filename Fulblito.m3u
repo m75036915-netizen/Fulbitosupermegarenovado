@@ -122,6 +122,9 @@ http://154.54.220.142:43167/play/a002/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar La Liga
 http://154.54.220.142:43167/play/a003/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VLM8yFLF/WA-1795972019527.jpg" group-title="Fútbol", Movistar La Liga Maserjuan
+http://51.255.39.160:1893/PANDA/7ZlhVM3jJD/255
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kgvDCCXY/WA-1795973273177.jpg" group-title="Fútbol", Liga de Campeones Movistar
 http://154.54.220.142:43167/play/a001/index.m3u8
 
