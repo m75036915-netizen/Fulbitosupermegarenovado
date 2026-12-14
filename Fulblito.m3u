@@ -580,13 +580,14 @@ http://cdn-zapster-ros.trapemn.tv:1935/CD_LATAMfg127/FoxSports3/playlist.m3u8
 http://45.192.3.47:8000/play/a0ft/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo 
-http://190.97.183.101:8028/play/a171/index.m3u8
+htt://181.119.233.211:8000/play/a032
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 1)
 http://168.228.44.241:9997/play/a07c
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 2)
-http://45.192.3.47:8000/play/a0hp/index.m3u8
+http://190.97.183.101:8028/play/a171/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C16nDqbn/WA-1792688388562.jpg" group-title="Fútbol", Univisión 
 http://45.192.3.47:8000/play/a0a7/index.m3u8
