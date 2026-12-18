@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 1)
-http://201.190.34.254:8001/play/a04i/index.m3u8
+http://181.65.191.173:8069/play/a0gq
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox SD mega (Servidor 2)
 http://181.119.233.211:8000/play/a044
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 3)
-http://177.53.153.21:8000/play/a199/index.m3u8
+http://201.190.34.254:8001/play/a04i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 4)
 http://38.129.17.34:8000/play/a07d/index.m3u8
@@ -16,6 +16,9 @@ http://190.97.183.101:8028/play/a0vx/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 6)
 http://152.200.195.188:8000/play/a023/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 4)
+http://177.53.153.21:8000/play/a199/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox ESA (Servidor 1)
 http://187.245.231.226:8000/play/a0vf/index.m3u8
