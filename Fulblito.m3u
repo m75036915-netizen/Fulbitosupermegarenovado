@@ -2,25 +2,25 @@
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 1)
 http://186.3.191.218:8000/play/a12b
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 1)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 2)
 http://181.65.191.173:8069/play/a0gq
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox SD mega (Servidor 2)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox SD mega (Servidor 3)
 http://181.119.233.211:8000/play/a044
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 3)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 4)
 http://201.190.34.254:8001/play/a04i/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 4)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 5)
 http://38.129.17.34:8000/play/a07d/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 5)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 6)
 http://190.97.183.101:8028/play/a0vx/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 6)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 7)
 http://152.200.195.188:8000/play/a023/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 4)
+#EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox HD mega (Servidor 8)
 http://177.53.153.21:8000/play/a199/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://photos.webwire.com/prmedia/8/356268/356268-1.jpg?2026819182956" group-title="FOX", Fox ESA (Servidor 1)
@@ -567,12 +567,15 @@ http://45.192.3.47:8000/play/a0ft/index.m3u8
 http://181.119.233.211:8000/play/a032
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 1)
-http://168.228.44.241:9997/play/a07c
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 2)
 http://190.97.183.101:8028/play/a171/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/C16nDqbn/WA-1792688388562.jpg" group-title="Fútbol", Univisión 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 2)
+http://168.228.44.241:9997/play/a07c
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C16nDqbn/WA-1792688388562.jpg" group-title="Fútbol", Univisión (Servidor 1)
+http://181.65.191.173:8069/play/a04b
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C16nDqbn/WA-1792688388562.jpg" group-title="Fútbol", Univisión (Servidor 2)
 http://45.192.3.47:8000/play/a0a7/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/LsHFKcm0/Canal-2-1080x1080-1.jpg" group-title="Canales de El Salvador 🇸🇻",Canal 2
