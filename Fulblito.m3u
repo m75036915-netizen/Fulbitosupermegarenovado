@@ -575,6 +575,9 @@ http://190.97.183.101:8028/play/a171/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM397WCY/IMG-20261014-WA0009.jpg" group-title="Fútbol", Telemundo Miami (Servidor 2)
 http://168.228.44.241:9997/play/a07c
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Hk4JzKbv/WA-1792688367555.jpg" group-title="Fútbol", Unimás
+http://181.119.233.211:8000/play/a03q
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C16nDqbn/WA-1792688388562.jpg" group-title="Fútbol", Univisión (Servidor 1)
 http://186.3.191.218:8000/play/a0yi
 
