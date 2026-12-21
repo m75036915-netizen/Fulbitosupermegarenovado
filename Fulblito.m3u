@@ -164,6 +164,27 @@ http://181.65.191.173:8069/play/a050
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BZLg5PdS/IMG-20261016-WA0031(1).jpg" group-title="Fútbol", ESPN 6 HD mega Centroamérica
 http://181.65.191.173:8069/play/a04z
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 1 HD
+http://181.65.207.51:8000/play/a01d
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 2 HD
+http://181.65.207.51:8000/play/a01b
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 3 HD
+http://181.65.207.51:8000/play/a018
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 4 HD
+http://181.65.207.51:8000/play/a01i
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 5 HD
+http://181.65.207.51:8000/play/a016
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 6 HD
+http://181.65.207.51:8000/play/a017
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 7 HD
+http://181.65.207.51:8000/play/a01g
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/s2k1HYVV/WA-1794447519675.jpg" group-title="Fútbol", ESPN PREMIUM HD mega Chile
 http://181.65.191.173:8069/play/a0aa
 
