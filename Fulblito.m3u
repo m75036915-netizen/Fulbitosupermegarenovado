@@ -164,8 +164,14 @@ http://181.65.191.173:8069/play/a050
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BZLg5PdS/IMG-20261016-WA0031(1).jpg" group-title="Fútbol", ESPN 6 HD mega Centroamérica
 http://181.65.191.173:8069/play/a04z
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN PREMIUM HD
+http://181.205.130.194:4000/play/a0fk
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 1 HD
 http://181.65.207.51:8000/play/a01d
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 1 SD
+http://181.205.130.194:4000/play/a07j
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50MxPCnw/IMG-20261016-WA0032.jpg" group-title="Fútbol",ESPN 2 HD
 http://181.65.207.51:8000/play/a01b
